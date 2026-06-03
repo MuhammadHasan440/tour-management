@@ -1,0 +1,133 @@
+export interface Review {
+  id: string
+  tourId: string
+  author: string
+  avatar: string
+  rating: number
+  title: string
+  comment: string
+  date: string
+}
+
+export const reviews: Review[] = [
+  {
+    id: '1',
+    tourId: '1',
+    author: 'Sarah Anderson',
+    avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah',
+    rating: 5,
+    title: 'Absolutely Unforgettable!',
+    comment: 'The European Grand Tour exceeded all my expectations. Every detail was perfectly planned, and our guide was incredibly knowledgeable. The stops in Paris, Rome, and Barcelona were magical.',
+    date: '2024-01-15',
+  },
+  {
+    id: '2',
+    tourId: '1',
+    author: 'Michael Chen',
+    avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Michael',
+    rating: 4.8,
+    title: 'Incredible Journey',
+    comment: 'Best trip of my life! The hotels were amazing, the food was exceptional, and the itinerary was well-paced. Highly recommended!',
+    date: '2024-01-10',
+  },
+  {
+    id: '3',
+    tourId: '2',
+    author: 'Emma Wilson',
+    avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Emma',
+    rating: 5,
+    title: 'Paradise Found',
+    comment: 'Bali is even more beautiful than the pictures. The spa treatments, rice terraces, and temples were absolutely stunning. Will definitely come back!',
+    date: '2024-01-08',
+  },
+  {
+    id: '4',
+    tourId: '2',
+    author: 'David Thompson',
+    avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=David',
+    rating: 4.9,
+    title: 'Tropical Dream',
+    comment: 'Everything about this tour was perfect. The sunset at Tanah Lot was breathtaking, and the Mount Batur sunrise was worth waking up early for.',
+    date: '2024-01-05',
+  },
+  {
+    id: '5',
+    tourId: '3',
+    author: 'Jessica Martinez',
+    avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Jessica',
+    rating: 4.7,
+    title: 'Safari Adventure Exceeded Expectations',
+    comment: 'Spotted the Big Five, went on a hot air balloon ride, and visited a Maasai village. The guides were fantastic and really knowledgeable about the wildlife.',
+    date: '2023-12-28',
+  },
+  {
+    id: '6',
+    tourId: '4',
+    author: 'James Lee',
+    avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=James',
+    rating: 4.8,
+    title: 'Northern Lights Magic',
+    comment: 'Saw the Northern Lights multiple times! Iceland is absolutely stunning. The Blue Lagoon, waterfalls, and glaciers were all incredible. Worth every penny.',
+    date: '2023-12-20',
+  },
+  {
+    id: '7',
+    tourId: '5',
+    author: 'Maria Rodriguez',
+    avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Maria',
+    rating: 4.6,
+    title: 'Machu Picchu is Worth It',
+    comment: 'The Inca Trail was challenging but so rewarding. Arriving at Machu Picchu at sunrise was one of the most memorable moments of my life.',
+    date: '2023-12-15',
+  },
+  {
+    id: '8',
+    tourId: '6',
+    author: 'Robert Kim',
+    avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Robert',
+    rating: 4.7,
+    title: 'Tokyo is Amazing',
+    comment: 'Tokyo is a perfect blend of modern and traditional. Mount Fuji views were spectacular, and the food was unbelievable. Will definitely return!',
+    date: '2023-12-10',
+  },
+  {
+    id: '9',
+    tourId: '7',
+    author: 'Lisa Garcia',
+    avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Lisa',
+    rating: 4.8,
+    title: 'Jungle Paradise',
+    comment: 'Costa Rica is pure paradise. The zip-lining through the canopy was exhilarating, and the wildlife we saw was incredible. The locals were so welcoming!',
+    date: '2023-12-05',
+  },
+  {
+    id: '10',
+    tourId: '8',
+    author: 'Ahmed Hassan',
+    avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Ahmed',
+    rating: 4.7,
+    title: 'Ancient Wonders Delivered',
+    comment: 'Standing in front of the pyramids was surreal. The Nile cruise was luxurious, and our Egyptologist guide brought the history to life.',
+    date: '2023-11-30',
+  },
+  {
+    id: '11',
+    tourId: '9',
+    author: 'Claire Stewart',
+    avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Claire',
+    rating: 4.8,
+    title: 'Island Paradise',
+    comment: 'Thailand exceeded expectations! The snorkeling in Phi Phi Islands was amazing, Bangkok is vibrant, and the beaches are pristine. Best value tour ever!',
+    date: '2023-11-25',
+  },
+  {
+    id: '12',
+    tourId: '10',
+    author: 'Nicholas Brown',
+    avatar: 'https://api.dicebear.com/7.x/avataaars/svg?seed=Nicholas',
+    rating: 4.9,
+    title: 'Greek Perfection',
+    comment: 'Santorini sunset was incredible! The whitewashed buildings, blue waters, and Greek hospitality made this the most romantic trip ever. Highly recommend!',
+    date: '2023-11-20',
+  },
+]
